@@ -21,10 +21,6 @@ def final_tree():
     root=tree_maker(Path("test folder"))
     return root
 
-def cwd(name):
-    f=Path("test folder")
-    for i in f.rglob("*"):
-        if i.name==name:
-            return i
-print(cwd("d.py"))
+
+
 
